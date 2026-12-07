@@ -20,4 +20,4 @@ See my year on GitHub: [Heinzez's GitHub Wrapped](https://gitshine.com/wrapped/H
 
 ## Find me
 
-[LinkedIn](https://www.linkedin.com/in/alex-mwanzia) · [Email](mailto:kalitialex13@gmail.com)
+[LinkedIn]([https://www.linkedin.com/in/alex-mwanzia-3700113a5/]) · [Email](mailto:kalitialex13@gmail.com)
